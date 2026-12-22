@@ -2,3 +2,5 @@
 node_modules/
 logs/state.json
 *.key
+.vercel
+.env*
